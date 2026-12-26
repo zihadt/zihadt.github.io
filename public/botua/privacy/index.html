@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Botua privacy policy</title>
+<meta name="description" content="What the Botua money tracker for Android reads, where it keeps it, and how to delete it.">
+<link rel="canonical" href="https://zitar.dev/botua/privacy/">
+<meta name="color-scheme" content="light dark">
+<!-- Standalone on purpose: no analytics, fonts or scripts, so reading this page is not tracked. -->
+<style>
+  :root { --bg: #faf3e7; --card: #fffdf7; --text: #16181d; --muted: #5c6370; --line: #e6decf; --link: #10274c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1014; --card: #171a21; --text: #e8e6e1; --muted: #9ba1ac; --line: #2a303a; --link: #a9bdf0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 36px 0 8px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 1.2rem; }
+  li { margin-bottom: 8px; }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .date { color: var(--muted); font-size: .95rem; margin-bottom: 24px; }
+  .short { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px 8px; }
+  .short h2 { margin-top: 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Botua privacy policy</h1>
+<p class="date">Last updated 22 December 2026</p>
+
+<p>Botua is a money tracker for Android, made by Zitar Labs. This policy covers the version on Google Play (<code>dev.zitar.botua</code>).</p>
+
+<section class="short">
+<h2>In short</h2>
+<ul>
+  <li>Botua reads your SMS to find messages from banks, cards and mobile wallets, and turns them into transactions.</li>
+  <li>Your data stays on your phone. We never receive it: Botua has no account and no server, and the app has no internet access.</li>
+  <li>Android can keep a copy of Botua's backup in your own Google account. You can turn that off.</li>
+  <li>There are no ads and no analytics in the app, and we don't sell or share your data.</li>
+  <li>You can delete everything in the app at any time.</li>
+</ul>
+</section>
+
+<h2>What Botua reads</h2>
+<ul>
+  <li><strong>SMS messages.</strong> With your permission, Botua reads the messages in your inbox and new ones as they arrive, including when the app is closed or not in use. It checks who sent each message, to find the ones from banks, cards and mobile wallets it knows. You can use Botua without this permission and type your transactions in.</li>
+  <li><strong>One contact at a time.</strong> If you add a person you share costs with, you pick them in Android's own contact list. Botua gets the name and the phone number you picked. It can't see the rest of your contacts.</li>
+  <li><strong>What you type in.</strong> For example cash spending, notes, balances, who owes you what, and your own mobile wallet numbers.</li>
+</ul>
+
+<h2>What Botua keeps on your phone</h2>
+<ul>
+  <li><strong>Messages from banks, cards and mobile wallets it knows,</strong> in full. They can include amounts, balances, part of an account or card number, shop names and transaction numbers. Botua keeps them so it can show where a transaction came from, and read them again when it learns a new message format.</li>
+  <li><strong>The transactions, wallets, people and settings</strong> made from those messages or typed in by you.</li>
+  <li><strong>The names of other business senders,</strong> with how many messages each one sent. The text of those messages is not kept, and neither are the phone numbers of people who text you.</li>
+</ul>
+<p>Messages about one-time codes and PINs are left out when Botua recognises them. A message from a bank in a format Botua doesn't know may be kept under “Unparsed messages” until you deal with it, and it could contain such a code.</p>
+<p>Botua also suggests categories. That works from your own past transactions, with a small model that runs on your phone.</p>
+
+<h2>How it is used</h2>
+<p>Only to run the app for you: to record your transactions, work out balances and totals, match transfers and repayments, and suggest categories. Nothing is used for advertising, credit scoring or profiling.</p>
+
+<h2>What leaves your phone</h2>
+<p>Botua itself sends nothing. Data leaves the phone only in these cases:</p>
+<ul>
+  <li><strong>Android's backup.</strong> Botua makes a backup every day and keeps the last seven on your phone. If backup is turned on in your phone's settings, Android may copy the newest one, including the stored messages, to your own Google account. Botua allows this only when Android encrypts the backup with your screen lock. We can't open it. The copy is on by default, and you can turn it off in More → Backup. Google handles it under <a href="https://policies.google.com/privacy">its own privacy policy</a>. Android can also carry the same file over when you set up a new phone.</li>
+  <li><strong>A backup file you save.</strong> It goes where you choose to put it. The file is not locked with a password, so keep it somewhere only you can open.</li>
+  <li><strong>A message format you share.</strong> If you teach Botua a new message format, you can choose to share it. It holds the wording of the message with the numbers left out: no amounts, account numbers or references. A name that was part of the wording could still be in it. You pick who gets it.</li>
+  <li><strong>Links you open.</strong> A bank's rate page or this policy opens in your browser. Botua adds nothing about you to the link.</li>
+</ul>
+<p>We don't share your data with anyone, because we never have it.</p>
+
+<h2>How it is protected</h2>
+<p>Your data is in Botua's private storage, which Android keeps other apps out of, and it is covered by your phone's own encryption. Botua doesn't have a lock of its own yet: anyone who can unlock your phone can open it, so use a screen lock.</p>
+
+<h2>How long it is kept, and how to delete it</h2>
+<p>Your data stays on your phone until you delete it.</p>
+<ul>
+  <li><strong>Everything:</strong> open More → Delete all data. This removes your transactions, wallets, people, settings, stored messages and daily backups. Uninstalling Botua does the same.</li>
+  <li><strong>One transaction:</strong> you can delete it in the app. The bank message it came from stays stored, so that it isn't recorded again.</li>
+  <li><strong>The copy in your Google account:</strong> delete it in your phone's settings, under Google and then Backup.</li>
+  <li><strong>Backup files you saved:</strong> delete them where you put them.</li>
+</ul>
+<p>Botua never deletes messages from your SMS app. To stop it reading SMS, turn the permission off in Android's settings for Botua.</p>
+<p>We hold no copy of your data, so there is nothing for us to delete on our side.</p>
+
+<h2>If you write to us</h2>
+<p>We get your email address and what you write, and use them only to answer you. Our email passes through and is kept by outside email providers. Ask us to delete your messages and we will. Please don't send PINs, passwords, one-time codes or full account numbers.</p>
+
+<h2>Children</h2>
+<p>Botua is made for adults and isn't aimed at anyone under 18.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be on this page with a new date. If Botua starts to read or send anything more than what is written here, the app will tell you first.</p>
+
+<h2>Contact</h2>
+<p>Zitar Labs, <a href="mailto:botua@zitar.dev">botua@zitar.dev</a></p>
+</main>
+</body>
+</html>
